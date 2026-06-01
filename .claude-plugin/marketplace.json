@@ -1,0 +1,13 @@
+{
+  "name": "ridhics-eva-plugins",
+  "owner": {
+    "name": "Ridhics"
+  },
+  "plugins": [
+    {
+      "name": "eva-valuation",
+      "source": "./eva-valuation",
+      "description": "EVA financial analysis skills backed by the Ridhics remote MCP connector — provenance-cited XBRL facts, financial statements, filing search, and valuation workflows."
+    }
+  ]
+}

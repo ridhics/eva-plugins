@@ -1,0 +1,7 @@
+{
+  "name": "eva-valuation",
+  "version": "0.1.0",
+  "description": "EVA financial analysis skills backed by the Ridhics remote MCP connector.",
+  "author": "Ridhics",
+  "license": "Proprietary"
+}
